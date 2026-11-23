@@ -1,0 +1,23 @@
+Captura: 2026-11-23 17:44:23 a 17:54:15 (9.9 min)
+Mensajes recibidos: 565
+
+Mensajes y periodo mediano por sensor:
+  accelerometer    113 mensajes   periodo mediano 5.0 s
+  battery          114 mensajes   periodo mediano 5.0 s
+  geolocation      114 mensajes   periodo mediano 5.0 s
+  gyroscope        112 mensajes   periodo mediano 5.0 s
+  magnetometer     112 mensajes   periodo mediano 5.0 s
+Retraso IoT Hub -> equipo: promedio 2.10 s, máximo 3.77 s
+
+Estadísticas por variable (mín | máx | promedio | desv. estándar):
+  accelerometer_x       -20.196     13.005     -0.475      3.985
+  accelerometer_y       -13.180     14.127      1.393      3.571
+  accelerometer_z        -9.292     15.154      8.547      4.070
+  battery                88.000     89.000     88.757      0.431
+  geolocation_alt      1002.000   1002.200   1002.144      0.090
+  gyroscope_x            -6.686      9.085      0.166      1.677
+  gyroscope_y            -5.314     11.881      0.155      2.049
+  gyroscope_z            -8.463      8.665     -0.227      1.701
+  magnetometer_x        -30.994     33.375     18.423     19.096
+  magnetometer_y        -33.956     31.781    -10.151     12.713
+  magnetometer_z        -30.638     27.431     -4.405     10.873

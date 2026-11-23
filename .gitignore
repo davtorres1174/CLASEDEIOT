@@ -24,3 +24,8 @@ Thumbs.db
 desktop.ini
 .DS_Store
 ~$*
+
+# Entrega 2: datos crudos del celular (incluyen latitud/longitud). Solo se publica telemetria_celular_publica.csv
+entrega2/datos/telemetria_celular.csv
+entrega2/datos/*_anterior_*
+entrega2/datos/mensajes_crudos*.jsonl
