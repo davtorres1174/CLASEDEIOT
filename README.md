@@ -10,6 +10,14 @@ Un Raspberry Pi simulado en el navegador ([Raspberry Pi Azure IoT Online Simulat
 
 ![Arquitectura de la solución](docs/arquitectura.png)
 
+## Entregas del curso
+
+| Carpeta | Entrega |
+|---|---|
+| raíz del repositorio | Entrega 1 (semana 3): Raspberry Pi simulado conectado a Azure IoT Hub |
+| [`entrega2/`](entrega2/) | Entrega 2 (semana 5): teléfono celular como dispositivo IoT con Azure IoT Hub y DPS |
+| [`entrega3/`](entrega3/) | Entrega final (semana 7): visualización web en tiempo real con Node.js, WebSocket y MQTT (ESP32 en Wokwi) |
+
 ## Estructura
 
 | Ruta | Contenido |

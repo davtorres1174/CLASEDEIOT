@@ -1,0 +1,8 @@
+hora,temperatura,humedad,aire,fuente
+2026-12-06 16:16:26,24.4,40,0,captura monitoreo_1 (antes de iniciar el registrador)
+2026-12-06 16:17:31,33.5,40,1,captura monitoreo_1 (antes de iniciar el registrador)
+2026-12-06 16:30:13,24.4,40,0,captura monitoreo_5 (inicio del cambio de humedad)
+2026-12-06 16:30:17,24.4,70.5,0,captura monitoreo_5 (línea «último» de la página)
+2026-12-06 16:31:34,24.4,70.5,0,captura monitoreo_6
+2026-12-06 16:31:43,24.4,50,0,captura monitoreo_6 (línea «último» de la página)
+2026-12-06 16:32:05,24.4,50,0,captura monitoreo_7 (línea «último» de la página)

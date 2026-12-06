@@ -29,3 +29,4 @@ desktop.ini
 entrega2/datos/telemetria_celular.csv
 entrega2/datos/*_anterior_*
 entrega2/datos/mensajes_crudos*.jsonl
+!.env.example

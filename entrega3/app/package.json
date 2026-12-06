@@ -1,0 +1,23 @@
+{
+  "name": "visualizacion-tiempo-real-iot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adaptación del ejemplo de Microsoft «web-apps-node-iot-hub-data-visualization» (MIT): la misma aplicación web en Node.js, con dos fuentes de datos: MQTT (HiveMQ, p. ej. el ESP32 de Wokwi) o Azure IoT Hub.",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "prueba-mqtt": "node scripts/publicar-prueba.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mqtt": "^4.3.8",
+    "ws": "^8.18.0"
+  },
+  "optionalDependencies": {
+    "@azure/event-hubs": "^5.12.0",
+    "rhea-promise": "^3.0.3"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,22 @@
+hora,temperatura,humedad,aire,fuente
+16:16:26,24.4,40.0,0,captura monitoreo_1 (antes de iniciar el registrador)
+16:17:31,33.5,40.0,1,captura monitoreo_1 (antes de iniciar el registrador)
+16:20:41,33.5,40.0,1,registrador MQTT
+16:21:35,18.300002,40.0,0,registrador MQTT
+16:21:38,24.4,40.0,0,registrador MQTT
+16:21:40,26.4,40.0,0,registrador MQTT
+16:21:42,24.4,40.0,0,registrador MQTT
+16:26:25,26.4,40.0,0,registrador MQTT
+16:27:13,28.5,40.0,0,registrador MQTT
+16:27:16,27.4,40.0,0,registrador MQTT
+16:28:05,25.4,40.0,0,registrador MQTT
+16:28:07,30.5,40.0,1,registrador MQTT
+16:28:24,29.5,40.0,0,registrador MQTT
+16:28:47,31.5,40.0,1,registrador MQTT
+16:29:36,33.5,40.0,1,registrador MQTT
+16:30:11,20.300002,40.0,0,registrador MQTT
+16:30:13,24.4,40.0,0,captura monitoreo_5 (inicio del cambio de humedad)
+16:30:17,24.4,70.5,0,captura monitoreo_5 (línea «último» de la página)
+16:31:34,24.4,70.5,0,captura monitoreo_6
+16:31:43,24.4,50.0,0,captura monitoreo_6 (línea «último» de la página)
+16:32:05,24.4,50.0,0,captura monitoreo_7 (línea «último» de la página)

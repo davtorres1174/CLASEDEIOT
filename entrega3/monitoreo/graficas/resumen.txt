@@ -1,0 +1,29 @@
+Registrador: 16:20:41 a 16:30:11 (9.5 min), 67 lecturas
+Intervalos normales (<= 2,6 s): 52 de 66; mediana 2.282 s, promedio 2.276 s
+Huecos (> 5 s): 12, suman 444 s (78 % del tiempo); mayor 174 s
+Lecturas esperadas a 2.28 s: 250; recibidas: 67
+RTT equipo <-> broker: 60 mediciones, mediana 170 ms, mín 167 ms, máx 305 ms
+Temperatura registrada: 18.3 a 33.5 °C; lecturas con aire encendido: 26 de 67
+
+Eventos (registrador + capturas):
+  16:16:26  T=24.4  H=40.0  aire=0  [captura monitoreo_1 (antes de iniciar el registrador)]
+  16:17:31  T=33.5  H=40.0  aire=1  [captura monitoreo_1 (antes de iniciar el registrador)]
+  16:20:41  T=33.5  H=40.0  aire=1  [registrador MQTT]
+  16:21:35  T=18.300002  H=40.0  aire=0  [registrador MQTT]
+  16:21:38  T=24.4  H=40.0  aire=0  [registrador MQTT]
+  16:21:40  T=26.4  H=40.0  aire=0  [registrador MQTT]
+  16:21:42  T=24.4  H=40.0  aire=0  [registrador MQTT]
+  16:26:25  T=26.4  H=40.0  aire=0  [registrador MQTT]
+  16:27:13  T=28.5  H=40.0  aire=0  [registrador MQTT]
+  16:27:16  T=27.4  H=40.0  aire=0  [registrador MQTT]
+  16:28:05  T=25.4  H=40.0  aire=0  [registrador MQTT]
+  16:28:07  T=30.5  H=40.0  aire=1  [registrador MQTT]
+  16:28:24  T=29.5  H=40.0  aire=0  [registrador MQTT]
+  16:28:47  T=31.5  H=40.0  aire=1  [registrador MQTT]
+  16:29:36  T=33.5  H=40.0  aire=1  [registrador MQTT]
+  16:30:11  T=20.300002  H=40.0  aire=0  [registrador MQTT]
+  16:30:13  T=24.4  H=40.0  aire=0  [captura monitoreo_5 (inicio del cambio de humedad)]
+  16:30:17  T=24.4  H=70.5  aire=0  [captura monitoreo_5 (línea «último» de la página)]
+  16:31:34  T=24.4  H=70.5  aire=0  [captura monitoreo_6]
+  16:31:43  T=24.4  H=50.0  aire=0  [captura monitoreo_6 (línea «último» de la página)]
+  16:32:05  T=24.4  H=50.0  aire=0  [captura monitoreo_7 (línea «último» de la página)]
